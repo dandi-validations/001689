@@ -1,0 +1,116 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:20:09,491 [    INFO] Validating 86 files
+2026-12-23 14:20:18,505 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:20:19,066 [    INFO] [1/86] PO2_SU_NWB/sub-exp-32/sub-exp-32_ses-su.nwb: 1 issue
+2026-12-23 14:20:19,897 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:20:19,923 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:20:19,924 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:20:19,957 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:20:19,990 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:20:20,455 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:20:20,464 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:20:20,536 [    INFO] [2/86] PO2_SU_NWB/sub-exp-12/sub-exp-12_ses-su.nwb: 1 issue
+2026-12-23 14:20:20,653 [    INFO] [3/86] PO2_SU_NWB/sub-exp-8/sub-exp-8_ses-su.nwb: 1 issue
+2026-12-23 14:20:20,733 [    INFO] [4/86] PO2_SU_NWB/sub-exp-9/sub-exp-9_ses-su.nwb: 1 issue
+2026-12-23 14:20:20,733 [    INFO] [5/86] PO2_SU_NWB/sub-exp-20/sub-exp-20_ses-su.nwb: 1 issue
+2026-12-23 14:20:20,774 [    INFO] [6/86] PO2_SU_NWB/sub-exp-33/sub-exp-33_ses-su.nwb: 1 issue
+2026-12-23 14:20:21,132 [    INFO] [7/86] PO2_SU_NWB/sub-exp-41/sub-exp-41_ses-su.nwb: 1 issue
+2026-12-23 14:20:21,148 [    INFO] [8/86] PO2_SU_NWB/sub-exp-19/sub-exp-19_ses-su.nwb: 1 issue
+2026-12-23 14:20:21,513 [    INFO] [9/86] PO2_SU_NWB/sub-exp-27/sub-exp-27_ses-su.nwb: 1 issue
+2026-12-23 14:20:22,554 [    INFO] [10/86] PO2_SU_NWB/sub-exp-26/sub-exp-26_ses-su.nwb: 1 issue
+2026-12-23 14:20:23,003 [    INFO] [11/86] PO2_SU_NWB/sub-exp-16/sub-exp-16_ses-su.nwb: 1 issue
+2026-12-23 14:20:23,248 [    INFO] [12/86] PO2_SU_NWB/sub-exp-17/sub-exp-17_ses-su.nwb: 1 issue
+2026-12-23 14:20:23,363 [    INFO] [13/86] PO2_SU_NWB/sub-exp-38/sub-exp-38_ses-su.nwb: 1 issue
+2026-12-23 14:20:23,390 [    INFO] [14/86] PO2_SU_NWB/sub-exp-24/sub-exp-24_ses-su.nwb: 1 issue
+2026-12-23 14:20:23,411 [    INFO] [15/86] PO2_SU_NWB/sub-exp-31/sub-exp-31_ses-su.nwb: 1 issue
+2026-12-23 14:20:23,746 [    INFO] [16/86] PO2_SU_NWB/sub-exp-34/sub-exp-34_ses-su.nwb: 1 issue
+2026-12-23 14:20:23,782 [    INFO] [17/86] PO2_SU_NWB/sub-exp-29/sub-exp-29_ses-su.nwb: 1 issue
+2026-12-23 14:20:24,882 [    INFO] [18/86] PO2_SU_NWB/sub-exp-39/sub-exp-39_ses-su.nwb: 1 issue
+2026-12-23 14:20:25,117 [    INFO] [19/86] PO2_SU_NWB/sub-exp-10/sub-exp-10_ses-su.nwb: 1 issue
+2026-12-23 14:20:25,499 [    INFO] [20/86] PO2_SU_NWB/sub-exp-28/sub-exp-28_ses-su.nwb: 1 issue
+2026-12-23 14:20:25,716 [    INFO] [21/86] PO2_SU_NWB/sub-exp-15/sub-exp-15_ses-su.nwb: 1 issue
+2026-12-23 14:20:25,972 [    INFO] [22/86] PO2_SU_NWB/sub-exp-30/sub-exp-30_ses-su.nwb: 1 issue
+2026-12-23 14:20:26,132 [    INFO] [23/86] PO2_SU_NWB/sub-exp-42/sub-exp-42_ses-su.nwb: 1 issue
+2026-12-23 14:20:26,326 [    INFO] [24/86] PO2_SU_NWB/sub-exp-40/sub-exp-40_ses-su.nwb: 1 issue
+2026-12-23 14:20:26,584 [    INFO] [25/86] PO2_SU_NWB/sub-exp-36/sub-exp-36_ses-su.nwb: 1 issue
+2026-12-23 14:20:27,040 [    INFO] [26/86] PO2_SU_NWB/sub-exp-5/sub-exp-5_ses-su.nwb: 1 issue
+2026-12-23 14:20:27,505 [    INFO] [27/86] PO2_SU_NWB/sub-exp-21/sub-exp-21_ses-su.nwb: 1 issue
+2026-12-23 14:20:27,822 [    INFO] [28/86] PO2_SU_NWB/sub-exp-22/sub-exp-22_ses-su.nwb: 1 issue
+2026-12-23 14:20:27,918 [    INFO] [29/86] PO2_SU_NWB/sub-exp-37/sub-exp-37_ses-su.nwb: 1 issue
+2026-12-23 14:20:28,067 [    INFO] [30/86] PO2_SU_NWB/sub-exp-13/sub-exp-13_ses-su.nwb: 1 issue
+2026-12-23 14:20:28,282 [    INFO] [31/86] PO2_SU_NWB/sub-exp-2/sub-exp-2_ses-su.nwb: 1 issue
+2026-12-23 14:20:28,762 [    INFO] [32/86] PO2_SU_NWB/sub-exp-3/sub-exp-3_ses-su.nwb: 1 issue
+2026-12-23 14:20:28,845 [    INFO] [33/86] PO2_SU_NWB/sub-exp-1/sub-exp-1_ses-su.nwb: 1 issue
+2026-12-23 14:20:29,171 [    INFO] [34/86] PO2_SU_NWB/sub-exp-23/sub-exp-23_ses-su.nwb: 1 issue
+2026-12-23 14:20:29,655 [    INFO] [35/86] PO2_SU_NWB/sub-exp-25/sub-exp-25_ses-su.nwb: 1 issue
+2026-12-23 14:20:30,057 [    INFO] [36/86] PO2_SU_NWB/sub-exp-4/sub-exp-4_ses-su.nwb: 1 issue
+2026-12-23 14:20:30,064 [    INFO] [37/86] PO2_SU_NWB/sub-exp-6/sub-exp-6_ses-su.nwb: 1 issue
+2026-12-23 14:20:30,517 [    INFO] [38/86] PO2_SU_NWB/sub-exp-43/sub-exp-43_ses-su.nwb: 1 issue
+2026-12-23 14:20:30,606 [    INFO] [39/86] PO2_SU_NWB/sub-exp-7/sub-exp-7_ses-su.nwb: 1 issue
+2026-12-23 14:20:30,837 [    INFO] [40/86] PO2_SU_NWB/sub-exp-18/sub-exp-18_ses-su.nwb: 1 issue
+2026-12-23 14:20:31,105 [    INFO] [41/86] PO2_SU_NWB/sub-exp-11/sub-exp-11_ses-su.nwb: 1 issue
+2026-12-23 14:20:31,627 [    INFO] [42/86] PO2_SU_NWB/sub-exp-14/sub-exp-14_ses-su.nwb: 1 issue
+2026-12-23 14:20:32,164 [    INFO] [43/86] PO2_SU_NWB/sub-exp-35/sub-exp-35_ses-su.nwb: 1 issue
+2026-12-23 14:20:32,208 [    INFO] [44/86] PO2_LFP_NWB/sub-exp-32/sub-exp-32_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:32,374 [    INFO] [45/86] PO2_LFP_NWB/sub-exp-8/sub-exp-8_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:32,588 [    INFO] [46/86] PO2_LFP_NWB/sub-exp-12/sub-exp-12_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:32,780 [    INFO] [47/86] PO2_LFP_NWB/sub-exp-20/sub-exp-20_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:33,156 [    INFO] [48/86] PO2_LFP_NWB/sub-exp-9/sub-exp-9_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:33,352 [    INFO] [49/86] PO2_LFP_NWB/sub-exp-33/sub-exp-33_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:33,765 [    INFO] [50/86] PO2_LFP_NWB/sub-exp-41/sub-exp-41_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:34,359 [    INFO] [51/86] PO2_LFP_NWB/sub-exp-19/sub-exp-19_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:34,500 [    INFO] [52/86] PO2_LFP_NWB/sub-exp-27/sub-exp-27_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:34,690 [    INFO] [53/86] PO2_LFP_NWB/sub-exp-26/sub-exp-26_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:34,742 [    INFO] [54/86] PO2_LFP_NWB/sub-exp-17/sub-exp-17_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:34,843 [    INFO] [55/86] PO2_LFP_NWB/sub-exp-16/sub-exp-16_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:35,236 [    INFO] [56/86] PO2_LFP_NWB/sub-exp-24/sub-exp-24_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:35,511 [    INFO] [57/86] PO2_LFP_NWB/sub-exp-31/sub-exp-31_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:36,071 [    INFO] [58/86] PO2_LFP_NWB/sub-exp-38/sub-exp-38_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:36,470 [    INFO] [59/86] PO2_LFP_NWB/sub-exp-34/sub-exp-34_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:36,740 [    INFO] [60/86] PO2_LFP_NWB/sub-exp-29/sub-exp-29_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:36,829 [    INFO] [61/86] PO2_LFP_NWB/sub-exp-39/sub-exp-39_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:37,028 [    INFO] [62/86] PO2_LFP_NWB/sub-exp-10/sub-exp-10_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:37,056 [    INFO] [63/86] PO2_LFP_NWB/sub-exp-28/sub-exp-28_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:37,366 [    INFO] [64/86] PO2_LFP_NWB/sub-exp-15/sub-exp-15_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:37,683 [    INFO] [65/86] PO2_LFP_NWB/sub-exp-30/sub-exp-30_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:38,125 [    INFO] [66/86] PO2_LFP_NWB/sub-exp-42/sub-exp-42_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:38,576 [    INFO] [67/86] PO2_LFP_NWB/sub-exp-36/sub-exp-36_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:38,964 [    INFO] [68/86] PO2_LFP_NWB/sub-exp-40/sub-exp-40_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:39,143 [    INFO] [69/86] PO2_LFP_NWB/sub-exp-5/sub-exp-5_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:39,199 [    INFO] [70/86] PO2_LFP_NWB/sub-exp-21/sub-exp-21_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:39,345 [    INFO] [71/86] PO2_LFP_NWB/sub-exp-22/sub-exp-22_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:39,537 [    INFO] [72/86] PO2_LFP_NWB/sub-exp-37/sub-exp-37_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:39,788 [    INFO] [73/86] PO2_LFP_NWB/sub-exp-13/sub-exp-13_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:40,310 [    INFO] [74/86] PO2_LFP_NWB/sub-exp-2/sub-exp-2_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:40,522 [    INFO] [75/86] PO2_LFP_NWB/sub-exp-1/sub-exp-1_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:40,972 [    INFO] [76/86] PO2_LFP_NWB/sub-exp-3/sub-exp-3_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:41,246 [    INFO] [77/86] PO2_LFP_NWB/sub-exp-23/sub-exp-23_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:41,370 [    INFO] [78/86] PO2_LFP_NWB/sub-exp-25/sub-exp-25_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:41,449 [    INFO] [79/86] PO2_LFP_NWB/sub-exp-6/sub-exp-6_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:41,535 [    INFO] [80/86] PO2_LFP_NWB/sub-exp-4/sub-exp-4_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:41,893 [    INFO] [81/86] PO2_LFP_NWB/sub-exp-7/sub-exp-7_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:42,208 [    INFO] [82/86] PO2_LFP_NWB/sub-exp-43/sub-exp-43_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:42,529 [    INFO] [83/86] PO2_LFP_NWB/sub-exp-18/sub-exp-18_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:42,745 [    INFO] [84/86] PO2_LFP_NWB/sub-exp-11/sub-exp-11_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:42,999 [    INFO] [85/86] PO2_LFP_NWB/sub-exp-35/sub-exp-35_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:43,019 [    INFO] [86/86] PO2_LFP_NWB/sub-exp-14/sub-exp-14_ses-lfp.nwb: 1 issue
+2026-12-23 14:20:44,361 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 172
+By severity:
+  ERROR: 86
+  INFO: 86
+By validator:
+  dandi: 172
+By standard:
+  DANDI-LAYOUT: 172
+2026-12-23 14:20:44,361 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.20.07Z-3823.log
+2026-12-23 14:20:45,042 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.20.45Z-24004.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
