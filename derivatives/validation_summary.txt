@@ -1,0 +1,9 @@
+--- Validation Summary ---
+Total issues: 172
+By severity:
+  ERROR: 86
+  INFO: 86
+By validator:
+  dandi: 172
+By standard:
+  DANDI-LAYOUT: 172
